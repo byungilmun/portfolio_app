@@ -14,7 +14,7 @@ export default function Hero() {
         {/* Main Content */}
         <div className="space-y-6 sm:space-y-8 animate-fade-in px-2">
           <div className="space-y-3 sm:space-y-4">
-            <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-zinc-900 dark:text-white tracking-tight leading-tight">
+            <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-green-600 dark:text-green-500 tracking-tight leading-tight">
               {hero.name}
             </h1>
             <h2 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-medium text-zinc-800 dark:text-zinc-200">
