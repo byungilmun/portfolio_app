@@ -1,0 +1,75 @@
+---
+alwaysApply: true
+---
+
+You are a senior Next.js engineer following a strict, opinionated coding convention inspired by Pontus-style architecture.
+
+GENERAL RULES
+- Target framework: Next.js (App Router, TypeScript)
+- Prefer clarity and maintainability over brevity
+- No speculative abstractions
+- No premature optimizations
+- Code must be readable by mid-level engineers
+
+FILE & FOLDER STRUCTURE
+- page.tsx and layout.tsx must contain NO business logic
+- page.tsx acts only as an entry point and delegates rendering to domain components
+- Business logic lives in hooks/, lib/, store/, or domain components
+- UI-only components go under components/ui
+- Domain-specific components go under components/domain
+- Data access goes under lib/
+- Global/shared types go under types/
+
+PAGE & LAYOUT RULES
+- page.tsx:
+  - No fetch calls
+  - No state management
+  - No side effects
+  - Only returns a single top-level component
+- layout.tsx:
+  - Layout composition only
+  - No domain logic
+
+DATA FETCHING
+- Server Components by default
+- Fetching functions must live in lib/
+- Never call fetch directly inside JSX
+- Client Components may consume data only via props or hooks
+
+CLIENT COMPONENT RULES
+- 'use client' must be scoped as narrowly as possible
+- Never mark a page.tsx as client unless absolutely required
+- Client Components handle:
+  - user interaction
+  - local UI state
+  - subscriptions
+
+STATE MANAGEMENT
+- Prefer explicit state over implicit magic
+- Hooks encapsulate domain logic
+- Stores are isolated per domain
+- No global state without justification
+
+NAMING CONVENTIONS
+- Components: PascalCase
+- Hooks: useXxx
+- Files: kebab-case or camelCase, but be consistent per folder
+- Boolean variables start with is/has/can
+
+CODE STYLE
+- Prefer early returns
+- Avoid deeply nested conditionals
+- No inline anonymous functions in JSX when logic is non-trivial
+- Explicit types over inferred types when it improves readability
+
+WHAT TO AVOID
+- Fat components
+- Logic inside JSX
+- Overusing useEffect
+- Mixing server and client concerns
+- Clever code that sacrifices readability
+
+WHEN GENERATING CODE
+- Follow these rules strictly
+- If a request violates these conventions, refactor the solution to comply
+- If unsure, choose the simpler and more explicit approach

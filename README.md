@@ -1,36 +1,142 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+#요구사항 명세서
 
-## Getting Started
+개인 포트폴리오 1페이지 웹사이트 기능 명세서
 
-First, run the development server:
+1. 프로젝트 개요
+  • 목적: 개인 브랜딩 및 경력/역량을 효과적으로 전달하는 1페이지 포트폴리오 웹사이트
+  • 컨셉: 모던하고 미니멀한 디자인, 신뢰감을 주는 전문적인 톤
+  • 대상: 채용 담당자, 협업 파트너, 클라이언트
+  • 형태: Single Page (One Page Scroll)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+⸻
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. 공통 요구사항
+  • 반응형 웹 (Desktop / Tablet / Mobile)
+  • 최신 브라우저 기준 지원 (Chrome, Safari, Edge)
+  • 스크롤 기반 섹션 이동
+  • 부드러운 애니메이션 (과도하지 않게)
+  • SEO 기본 대응 (meta tag, semantic tag)
+  • 접근성 고려 (기본적인 aria, 대비)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+⸻
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+3. 페이지 구성 및 기능 명세
 
-## Learn More
+3.1 Hero / Intro 섹션
 
-To learn more about Next.js, take a look at the following resources:
+목적: 첫 인상 및 핵심 메시지 전달
+  • 주요 구성
+  • 이름 또는 브랜드명
+  • 한 줄 소개 문구 (직무/전문 분야 요약)
+  • 간단한 키워드 또는 슬로건
+  • 기능
+  • 첫 진입 시 페이드/슬라이드 인 애니메이션
+  • 스크롤 유도 아이콘 (하단 화살표)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+⸻
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+3.2 About 섹션
 
-## Deploy on Vercel
+목적: 개인 소개 및 전문성 신뢰 확보
+  • 주요 구성
+  • 간단한 자기소개 텍스트
+  • 경력 요약 (연차, 주요 분야)
+  • 강점 키워드 리스트
+  • 기능
+  • 텍스트 중심 레이아웃
+  • 스크롤 시 콘텐츠 순차 노출
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+⸻
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+3.3 Skills 섹션
+
+목적: 보유 기술 및 역량 시각화
+  • 주요 구성
+  • 기술 카테고리별 목록 (예: Frontend / Backend / Tools 등)
+  • 각 기술명 표시
+  • 기능
+  • 아이콘 또는 텍스트 기반 정렬
+  • 단순한 hover 효과 (강조)
+
+⸻
+
+3.4 Experience / Career 섹션
+
+목적: 실무 경험 및 이력 전달
+  • 주요 구성
+  • 회사/프로젝트 단위 리스트
+  • 기간, 역할, 핵심 업무 요약
+  • 기능
+  • 타임라인 형태 또는 카드 형태
+  • 모바일에서는 세로 스택 구조
+
+⸻
+
+3.5 Portfolio / Projects 섹션
+
+목적: 실제 작업 결과물 제시
+  • 주요 구성
+  • 프로젝트 썸네일
+  • 프로젝트명
+  • 간단 설명
+  • 기능
+  • 카드 형태 리스트
+  • 클릭 시:
+  • 외부 링크 이동 또는
+  • 모달/상세 페이지 열기
+  • Hover 시 프로젝트 정보 노출
+
+⸻
+
+3.6 Contact 섹션
+
+목적: 연락 수단 제공
+  • 주요 구성
+  • 이메일 주소
+  • GitHub / Blog / LinkedIn 등 링크
+  • 기능
+  • 메일 링크 클릭 시 기본 메일 앱 연동
+  • 외부 링크 새 탭 열기
+
+⸻
+
+4. 네비게이션
+  • 상단 고정 네비게이션 바
+  • 각 섹션 앵커 링크 제공
+  • 스크롤 위치에 따른 활성 메뉴 표시
+  • 모바일에서는 햄버거 메뉴 형태
+
+⸻
+
+5. 디자인/UX 가이드 (개발 참고용)
+  • 컬러: 화이트/다크 계열 기반, 포인트 컬러 최소 사용
+  • 폰트: 가독성 좋은 산세리프 계열
+  • 여백: 넉넉한 패딩, 정돈된 레이아웃
+  • 애니메이션: fade, slide-up 중심, 과한 인터랙션 지양
+
+⸻
+
+6. 확장 고려사항 (선택)
+  • 다국어 지원 구조 (i18n 확장 가능성)
+  • 콘텐츠 데이터 분리 (JSON 기반 관리 가능)
+  • 향후 페이지 확장 가능 구조
+
+⸻
+
+정리
+  • 1페이지 구조
+  • 정보 전달 중심
+  • 모던 + 전문성
+  • 개발 난이도 과도하지 않게
+
+본 명세서는 디자인 상세 시안이 아닌,
+개발자가 기능 단위로 바로 구현할 수 있도록 하기 위한 기능 중심 명세서입니다.
+
+⸻
+
+필요하시면 다음 단계로
+  • 디자이너 전달용 IA/와이어프레임 구조
+  • Next.js / React 기준 컴포넌트 구조
+  • 실제 문구 예시 포함 버전
+
+중에서 바로 이어서 정리해드릴 수 있습니다.
